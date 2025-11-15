@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MaverickEarns – Home Improvement, Fashion, Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      color: #222;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: white;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 24px;
+      letter-spacing: -1px;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+    }
+    .hero {
+      height: 70vh;
+      background: url('https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 48px;
+      max-width: 600px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .section-title {
+      font-size: 32px;
+      margin: 60px 40px 20px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 0 40px 60px;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      transition: transform .2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    footer {
+      padding: 40px;
+      text-align: center;
+      background: #111;
+      color: #eee;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MaverickEarns</h1>
+    <nav>
+      <a href="#home-improvement">Home Improvement</a>
+      <a href="#fashion">Fashion</a>
+      <a href="#beauty">Beauty & Skincare</a>
+      <a href="#blog">Blog</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Discover the Best Deals & Expert Guides in Home Improvement, Fashion & Skincare.</h2>
+  </section>
+
+  <h3 class="section-title" id="home-improvement">Home Improvement Picks</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>Top 10 Smart Home Gadgets</h4>
+        <p>Upgrade your home with the latest automation essentials.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505692794403-34cb0b1c2041?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>Best Budget Power Tools</h4>
+        <p>Affordable tools with pro-level performance.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-title" id="fashion">Fashion Trends</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>2025 Minimalist Wardrobe Essentials</h4>
+        <p>Build a clean, modern and stylish collection.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>Top Affordable Sneakers</h4>
+        <p>Stylish designs that don’t break your budget.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-title" id="beauty">Beauty & Skincare</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b66?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>Best Face Serums for Glowing Skin</h4>
+        <p>Expert-tested products for a flawless routine.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596464716127-f4f7430cb6bd?auto=format&fit=crop&w=800&q=60" />
+      <div class="card-content">
+        <h4>Top Sunscreens for Daily Use</h4>
+        <p>Protect your skin with lightweight formulas.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>MaverickEarns.com © 2025 • Affiliate Guides & Reviews</p>
+  </footer>
+
+<!-- LOGO (SVG) -->
+<section id="logo" style="padding:40px; text-align:center;">
+<svg width="180" height="60" viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="80" rx="12" fill="#111"/>
+  <text x="150" y="50" text-anchor="middle" fill="white" font-size="32" font-family="Inter" font-weight="700">MaverickEarns</text>
+</svg>
+</section>
+
+<!-- BLOG POST TEMPLATE -->
+<section id="blog-template" style="padding:40px;">
+  <h2>Blog Post Template</h2>
+  <h1>Title of the Article</h1>
+  <p><em>Published on: DATE • By MaverickEarns</em></p>
+  <h2>Introduction</h2>
+  <p>Introduce the topic and explain why it matters.</p>
+  <h2>Main Section</h2>
+  <p>Details, guides, tips.</p>
+  <h3>Sub-section</h3>
+  <ul>
+    <li>Point one</li>
+    <li>Point two</li>
+    <li>Point three</li>
+  </ul>
+  <h2>Conclusion</h2>
+  <p>Wrap up and add an affiliate CTA.</p>
+</section>
+
+<!-- PRODUCT REVIEW TEMPLATE -->
+<section id="review-template" style="padding:40px;">
+  <h2>Product Review Template</h2>
+  <h1>Product Name Review (2025)</h1>
+  <p><em>Rating: ⭐⭐⭐⭐⭐ (4.8/5)</em></p>
+  <h2>Overview</h2>
+  <p>Summary of the product.</p>
+  <h2>Pros</h2>
+  <ul>
+    <li>Pro 1</li>
+    <li>Pro 2</li>
+    <li>Pro 3</li>
+  </ul>
+  <h2>Cons</h2>
+  <ul>
+    <li>Con 1</li>
+  </ul>
+  <h2>Verdict</h2>
+  <p>Final thoughts + affiliate link CTA.</p>
+</section>
+
+<!-- COMPARISON TABLE TEMPLATE -->
+<section id="comparison" style="padding:40px;">
+  <h2>Comparison Table Template</h2>
+  <table style="width:100%; border-collapse:collapse;">
+    <tr style="background:#eee;">
+      <th style="padding:12px; border:1px solid #ccc;">Feature</th>
+      <th style="padding:12px; border:1px solid #ccc;">Product A</th>
+      <th style="padding:12px; border:1px solid #ccc;">Product B</th>
+    </tr>
+    <tr>
+      <td style="padding:12px; border:1px solid #ccc;">Price</td>
+      <td style="padding:12px; border:1px solid #ccc;">$</td>
+      <td style="padding:12px; border:1px solid #ccc;">$$</td>
+    </tr>
+    <tr>
+      <td style="padding:12px; border:1px solid #ccc;">Rating</td>
+      <td style="padding:12px; border:1px solid #ccc;">4.5</td>
+      <td style="padding:12px; border:1px solid #ccc;">4.8</td>
+    </tr>
+  </table>
+</section>
+
+<!-- WORDPRESS VERSION NOTES -->
+<section id="wordpress-version" style="padding:40px;">
+  <h2>WordPress Version Structure</h2>
+  <ul>
+    <li>Create pages: Home, Blog, Reviews, Deals</li>
+    <li>Use Elementor for hero section + grids</li>
+    <li>Use Custom Post Types for Reviews</li>
+    <li>Install Pretty Links for affiliate management</li>
+    <li>Use Astra or Kadence theme</li>
+  </ul>
+</section>
+
+<!-- SEO OPTIMIZED CATEGORIES -->
+<section id="seo-categories" style="padding:40px;">
+  <h2>SEO‑Optimized Categories</h2>
+  <ul>
+    <li><strong>Home Improvement</strong>
+      <ul>
+        <li>Smart Home Gadgets</li>
+        <li>DIY Tools & Guides</li>
+        <li>Interior Design Ideas</li>
+        <li>Budget Home Upgrades</li>
+      </ul>
+    </li>
+    <li><strong>Fashion</strong>
+      <ul>
+        <li>Men’s Style</li>
+        <li>Women’s Style</li>
+        <li>Sneaker Reviews</li>
+        <li>Minimalist Wardrobe Guides</li>
+      </ul>
+    </li>
+    <li><strong>Beauty & Skincare</strong>
+      <ul>
+        <li>Skin Care Routines</li>
+        <li>Product Reviews</li>
+        <li>Haircare & Grooming</li>
+        <li>Affordable Skincare Finds</li>
+      </ul>
+    </li>
+    <li><strong>Deals & Comparisons</strong>
+      <ul>
+        <li>Best Budget Products</li>
+        <li>Product A vs Product B</li>
+        <li>Top 10 Lists</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<!-- ABOUT PAGE TEMPLATE -->
+<section id="about-page" style="padding:40px;">
+  <h2>About Page Template</h2>
+  <h1>About MaverickEarns</h1>
+  <p>MaverickEarns is your trusted source for honest reviews, helpful guides, and curated deals in Home Improvement, Fashion, and Beauty & Skincare. We focus on delivering high‑quality, research‑based content to help you make smart purchasing decisions.</p>
+  <h2>Our Mission</h2>
+  <p>To simplify online shopping by providing transparent recommendations, expert comparisons, and the best value‑focused product lists.</p>
+  <h2>Why Trust Us?</h2>
+  <ul>
+    <li>We test and research products thoroughly</li>
+    <li>No fake hype — only honest insights</li>
+    <li>Simple guides anyone can follow</li>
+  </ul>
+</section>
+
+<!-- CONTACT PAGE TEMPLATE -->
+<section id="contact-page" style="padding:40px;">
+  <h2>Contact Page Template</h2>
+  <h1>Contact Us</h1>
+  <p>Have questions, partnership offers, or product review requests? Reach out using the details below.</p>
+  <p><strong>Email:</strong> steve.a.maverick@gmail.com</p>
+  <p><strong>Business Hours:</strong> Monday – Saturday, 9am – 6pm</p>
+</section>
+
+<!-- AFFILIATE DISCLOSURE PAGE TEMPLATE -->
+<section id="affiliate-disclosure" style="padding:40px;">
+  <h2>Affiliate Disclosure</h2>
+  <h1>Affiliate Disclosure</h1>
+  <p>Some links on MaverickEarns.com are affiliate links. This means that at no extra cost to you, we may earn a commission if you purchase through these links.</p>
+  <h2>Why We Use Affiliate Links</h2>
+  <p>Affiliate earnings support the website and allow us to continue creating free, high‑quality content.</p>
+  <h2>Our Commitment</h2>
+  <ul>
+    <li>We only recommend products we believe in</li>
+    <li>Honest reviews come first</li>
+    <li>You are never charged extra because of our links</li>
+  </ul>
+</section>
+
+</body>
+</html>
